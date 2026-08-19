@@ -9,6 +9,7 @@ each folder records the bibliographic reference and points to the official sourc
 
 | Publication | Year | Publisher | Folder |
 |---|---|---|---|
+| Follow NVIDEA (and W3C and History) — *essay on the deterministic / non-deterministic seam* | 2026 | — (draft) | [`follow-nvidea/`](follow-nvidea/) |
 | Defining Data-Driven Software Development — *Developing on a Multi-Model Database Management System* | 2017 | O'Reilly Media | [`defining-data-driven-software-development/`](defining-data-driven-software-development/) |
 
 ## Layout
